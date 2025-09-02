@@ -1,0 +1,36 @@
+{
+  "name": "student-management-backend",
+  "version": "1.0.0",
+  "description": "this api is for student management app",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/ibrahim4informatics/student-management-app.git"
+  },
+  "author": "ibrahim",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ibrahim4informatics/student-management-app/issues"
+  },
+  "homepage": "https://github.com/ibrahim4informatics/student-management-app#readme",
+  "dependencies": {
+    "@prisma/client": "^6.15.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.9",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "prisma": "^6.15.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
